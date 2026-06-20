@@ -1,10 +1,10 @@
+import os
 import requests
 from twilio.rest import Client
 
-api_key = "5c04e3bb09cfba6acd01357513f1ef1e"
-twilio_recovery_code = "1A5FLR3342GR3NRKMPRYHCYL"
-account_sid = "ACf3d9202f050550a1d5ac48f41b67c823"
-auth_token = "3afa977dce51280c7697f16b1647b83a"
+api_key = os.environ["API_KEY"]
+account_sid = os.environ["ACCOUNT_SID"]
+auth_token = os.environ["AUTH_TOKEN"]
 
 parameters = {"lat": 28.632429,
               "lon": 77.218788,
