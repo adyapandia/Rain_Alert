@@ -6,8 +6,8 @@ api_key = os.environ["API_KEY"]
 account_sid = os.environ["ACCOUNT_SID"]
 auth_token = os.environ["AUTH_TOKEN"]
 
-parameters = {"lat": 28.632429,
-              "lon": 77.218788,
+parameters = {"lat": 35.6762,
+              "lon": 139.6500,
               "appid": api_key,
               "cnt": 4}
 
