@@ -2,7 +2,7 @@ name: Daily Script
 
 on:
   schedule:
-    - cron: '30 2 * * *'  # 2:30 AM UTC daily
+    - cron: '00 12 * * *'  # 2:30 AM UTC daily
   workflow_dispatch:
 
 jobs:
